@@ -1,0 +1,12 @@
+{
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "features": [
+    "authentication"
+  ],
+  "appSlug": "streamscout",
+  "serviceOrigin": "https://www.disposabl.dev",
+  "apiOrigin": "https://streamscout.disposabl.xyz"
+}
