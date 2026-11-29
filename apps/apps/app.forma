@@ -1,7 +1,7 @@
 forma streamscout
 
 theme
-  surface.page = #0b1018 scheme=fixed
+  surface.page = #801541 scheme=fixed
   surface.panel = #161e2b scheme=fixed
   surface.hero = #0e1826 scheme=fixed
   ink.primary = #f5f7fc scheme=fixed
