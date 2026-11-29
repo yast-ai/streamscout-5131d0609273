@@ -1,35 +1,21 @@
 {
   "$schema": ".exact/checkout/scripts/app.schema.json",
-  "name": "streamscout",
-  "short_name": "streamscout",
+  "name": "StreamScout",
+  "short_name": "StreamScout",
   "id": "dev.disposabl.app.astreamscout27539a66",
   "start_url": "/",
   "display": "standalone",
-  "env": [
-    "CONVEX_ORIGIN",
-    "CONVEX_SITE_ORIGIN"
-  ],
   "app": {
     "id": "dev.disposabl.app.astreamscout27539a66",
-    "name": "streamscout"
+    "name": "StreamScout"
   },
   "variants": {
     "preview": {
       "idSuffix": ".preview",
-      "name": "streamscout Preview"
+      "name": "StreamScout Preview"
     }
   },
   "host": {
-    "web": {
-      "head": [
-        {
-          "script": {
-            "src": "/assets/platform-web.js?v=2",
-            "defer": true
-          }
-        }
-      ]
-    },
     "android": {
       "id": "dev.disposabl.app.astreamscout27539a66"
     },
@@ -62,14 +48,10 @@
   "version": "0.1.0",
   "icons": [
     {
-      "src": "assets/icon.png",
+      "src": "assets/streamscout-icon.png",
       "type": "image/png",
       "sizes": "1024x1024",
       "purpose": "any"
     }
-  ],
-  "before_build": [
-    "bun",
-    "scripts/locales.mjs"
   ]
 }

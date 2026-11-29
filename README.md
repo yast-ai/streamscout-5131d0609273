@@ -138,3 +138,16 @@ Enable `payments` and `authentication` in `disposabl.json` and set `AUTUMN_SECRE
 Removing `payments` hides pricing and disables the app’s billing endpoints. Existing subscriptions continue in the billing provider. Manage renewals and cancellations there before removing the app’s customer portal.
 
 In Autumn, create a consumable metered feature named `disposabl_credits`, a USD 5 monthly plan `disposabl_monthly` with 750 credits resetting each month, and a prepaid add-on `disposabl_topup` priced at USD 5 per 500 credits. The [billing action](packages/backend/convex/billing/index.ts) checks the configured offer before sending a signed-in user to checkout.
+
+## StreamScout catalog and watchlist
+
+StreamScout is a US-focused streaming discovery prototype for Android and iOS.
+The bundled sample catalog works without an account or API key. Search and service
+filters operate on that sample; they do not represent real-time streaming rights.
+From a title page, **Check on JustWatch** opens the current listing search in a
+browser. The watchlist is stored on-device and does not sync across devices.
+Poster artwork is sourced from TMDB; this app is not endorsed by TMDB or JustWatch.
+
+From the repository root, run `bun scripts/exact.mjs test web` for the
+cross-platform UI contract tests, or `bun scripts/exact.mjs verify android` /
+`bun scripts/exact.mjs verify ios` with the respective device tooling.
